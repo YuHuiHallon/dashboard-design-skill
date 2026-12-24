@@ -439,3 +439,10 @@ linked, never copied. Everything in the skill is written in our own words.
 ## License
 
 [MIT](LICENSE)
+
+
+## 📖 Notes
+Content is for learning reference only.
+Information may become outdated.
+## 💬 Correction
+If you find mistakes, submit PR to fix.
